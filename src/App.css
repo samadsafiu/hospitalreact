@@ -1,0 +1,199 @@
+/* import heart from './heart.png'; */
+.landing-page {
+  min-height: 100vh;
+  background: #f4f8f7;
+  color: #1f3438;
+  font-family: "Segoe UI", Arial, sans-serif;
+  /* background-image:url('heart.png'); */
+  background-size: cover;
+}
+
+.landing-header {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  border-bottom: 1px solid #e1e9e7;
+  background: #fff;
+}
+
+.landing-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+}
+
+.landing-brand span {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #dcefeB;
+  color: #277f76;
+  font-size: 26px;
+}
+
+.landing-header button {
+  border: 1px solid #dfe7e5;
+  border-radius: 7px;
+  background: #fff;
+  color: #40565a;
+  padding: 9px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.landing-content {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px;
+}
+
+.landing-content p {
+  color: #277f76;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.landing-content h1 {
+  margin: 12px 0;
+  font-size: clamp(38px, 6vw, 64px);
+}
+
+.landing-content span {
+  color: #718386;
+  font-size: 17px;
+}
+.landing-sidebar {
+  position: fixed;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 0 16px 28px;
+  border-right: 1px solid #e1e9e7;
+  background: #fff;
+  box-shadow: 8px 0 24px rgb(31 52 56 / 4%);
+}
+
+.landing-sidebar .landing-brand {
+  height: 72px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  border-bottom: 1px solid #e1e9e7;
+}
+
+.landing-sidebar nav::before {
+  display: block;
+  margin: 0 10px 12px;
+  color: #91a09f;
+  content: "HOSPITAL MENU";
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.landing-sidebar ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.landing-sidebar a,
+.landing-sidebar .landing-sidebar-logout {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: #536b70;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.landing-sidebar .landing-sidebar-logout {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: #c74242;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.landing-sidebar a.active {
+  background: #e9f5f2;
+  color: #13877f;
+}
+
+.landing-sidebar a:hover,
+.landing-sidebar .landing-sidebar-logout:hover {
+  background: #f3f8f6;
+  color: #13877f;
+}
+
+.landing-sidebar a:focus-visible,
+.landing-sidebar .landing-sidebar-logout:focus-visible {
+  outline: 3px solid #a9dcd4;
+  outline-offset: 2px;
+}
+
+.landing-page > section:last-child {
+  margin-left: 250px;
+  padding: 28px 32px;
+}
+
+@media (max-width: 640px) {
+  .landing-sidebar {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 16px;
+    border-right: 0;
+    border-bottom: 1px solid #e1e9e7;
+    box-shadow: none;
+  }
+
+  .landing-sidebar ul {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+  }
+
+  .landing-sidebar li {
+    flex: 0 0 auto;
+  }
+
+  .landing-sidebar a,
+  .landing-sidebar .landing-sidebar-logout {
+    min-height: 40px;
+    padding: 0 11px;
+    white-space: nowrap;
+  }
+
+  .landing-page > section:last-child {
+    margin-left: 0;
+    padding: 20px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-sidebar a,
+  .landing-sidebar .landing-sidebar-logout {
+    transition: none;
+  }
+}

@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import heart from './heart.png';
+import heart from '../heart.png';
 import './Loginpage.css';
 
 function Loginpage({ onLoginSuccess }) {
   const [showPassword, setShowPassword] = useState(false);
+  const [fullName, setFullName] = useState(() => window.localStorage.getItem('Studentname') || '');
   const [email, setEmail] = useState(() => {
     const storedEmail = window.localStorage.getItem('email') || 'admin@carepoint.com';
     window.localStorage.setItem('email', storedEmail);
@@ -26,7 +27,7 @@ function Loginpage({ onLoginSuccess }) {
       && password === (storedPassword || '')
     ) {
       setError('');
-      onLoginSuccess();
+      onLoginSuccess(fullName.trim());
       return;
     }
     setError('Incorrect email or password.');
@@ -46,25 +47,25 @@ function Loginpage({ onLoginSuccess }) {
       <div>
       <img style={{display:"flex", alignItems:"center",justifySelf:"center"}} src={heart} alt="Lifecare" />
       </div>  
-      {/* <img src={heart} alt="CarePoint heart monitor" /> */}
+     
       </section>
 
       <section className="login-section2">
         <div className="login-card">
           <h1>Sign in to your account</h1>
-          {/* <p className="demo-credentials">Demo: admin@carepoint.com / admin123</p> */}
-            <label className="form-label" htmlFor="name">Full Name</label>
-
-<input
-id="name"
-name="name"
-type="text"
-placeholder="FULL NAME"
-
-/>
-
 
           <form onSubmit={handleSubmit}>
+            <label className="form-label" htmlFor="name">Full Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="FULL NAME"
+              value={fullName}
+              onChange={(event) => setFullName(event.target.value)}
+              required
+            />
+
             <label htmlFor="email">Email address</label>
             <input
               id="email"
