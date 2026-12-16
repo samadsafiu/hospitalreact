@@ -24,6 +24,38 @@ test('renders the login form', () => {
   expect(screen.getByLabelText('Password')).toBeInTheDocument();
 });
 
+test('starts with empty login fields even when values were saved before refresh', () => {
+  window.localStorage.setItem('Studentname', 'Saved User');
+  window.localStorage.setItem('email', 'saved@example.com');
+  window.localStorage.setItem('password', 'saved-password');
+
+  renderApp();
+
+  expect(screen.getByLabelText('Full Name')).toHaveValue('');
+  expect(screen.getByLabelText('Email address')).toHaveValue('');
+  expect(screen.getByLabelText('Password')).toHaveValue('');
+});
+
+test('does not sign in unless a first and last name are entered', () => {
+  renderApp();
+
+  fireEvent.change(screen.getByLabelText('Full Name'), {
+    target: { value: 'Demo' },
+  });
+  fireEvent.change(screen.getByLabelText('Email address'), {
+    target: { value: 'admin@lifecare.com' },
+  });
+  fireEvent.change(screen.getByLabelText('Password'), {
+    target: { value: 'adminlifecare' },
+  });
+  fireEvent.click(screen.getByRole('button', { name: 'Sign in' }));
+
+  expect(screen.getByRole('alert')).toHaveTextContent(
+    'Enter your full name, including first and last name.'
+  );
+  expect(screen.getByRole('heading', { name: /sign in to your account/i })).toBeInTheDocument();
+});
+
 test('opens the landing page with valid demo credentials', () => {
   const { unmount } = renderApp();
 

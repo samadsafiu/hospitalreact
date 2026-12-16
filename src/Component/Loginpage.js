@@ -4,21 +4,27 @@ import './Loginpage.css';
 
 function Loginpage({ onLoginSuccess }) {
   const [showPassword, setShowPassword] = useState(false);
-  const [fullName, setFullName] = useState(() => window.localStorage.getItem('Studentname') || '');
+  const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState(() => {
     const storedEmail = window.localStorage.getItem('email') || 'admin@lifecare.com';
     window.localStorage.setItem('email', storedEmail);
-    return storedEmail;
+    return '';
   });
   const [password, setPassword] = useState(() => {
     const storedPassword = window.localStorage.getItem('password') || 'adminlifecare';
     window.localStorage.setItem('password', storedPassword);
-    return storedPassword;
+    return '';
   });
   const [error, setError] = useState('');
 
   const handleSubmit = (event) => {
     event.preventDefault();
+    const normalizedName = fullName.trim();
+    if (normalizedName.split(/\s+/).length < 2) {
+      setError('Enter your full name, including first and last name.');
+      return;
+    }
+
     const storedEmail = window.localStorage.getItem('email');
     const storedPassword = window.localStorage.getItem('password');
 
@@ -27,7 +33,7 @@ function Loginpage({ onLoginSuccess }) {
       && password === (storedPassword || '')
     ) {
       setError('');
-      onLoginSuccess(fullName.trim());
+      onLoginSuccess(normalizedName);
       return;
     }
     setError('Incorrect email or password.');
@@ -36,18 +42,13 @@ function Loginpage({ onLoginSuccess }) {
   return (
     <main className="login">
       <section className="login-art">
-      <div style={{display:"flex", alignItems:"center",marginTop:"30px",marginLeft:"10px"}}>
-            <div className="brand">
+        <div className="brand">
           <span aria-hidden="true">
             <img id="logo" src={heart} alt="Heart icon" />
           </span>
           <strong>Lifecare</strong>
         </div>
-      </div>
-      <div>
-      <img style={{display:"flex", alignItems:"center",justifySelf:"center"}} src={heart} alt="Lifecare" />
-      </div>  
-     
+        <img src={heart} alt="Lifecare" />
       </section>
 
       <section className="login-side">
