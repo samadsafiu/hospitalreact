@@ -1,70 +1,55 @@
-# Getting Started with Create React App
+# Clinic Appointment Management System
+**Student Name:** SAFIU ABDULSAMAD SAMUEL  
+**Batch:** CERTIFICATE OF PROFICIENCY IN INFORMATION SYSTEM MANAGEMENT 12(CPISM 12)
+**Project Title:** Hospital Appointment Management System
+## Summary
+A hospital tool for registering patients, booking appointments, and tracking appointment status.
+## Features
+- Logging in with the right receiptionist information 
+- Register patients
+- View all existing patient
+- Search and filter patient through name,medical id,number,email
+- Book appointment
+- View the appointment list
+- Search and filter appointments
+- Update appointment status
+- View the total amount of patient through dashboard
+- View the total amount of appointment through dashboard
+- View the sucessfull and pending appointment
+- See available doctors and offline doctors
+- Change to dark or light mode through settings
+- It is responsive on all devices
+- It has a logout features to log out of the website 
+## Logins Details
+- FULLNAME= it is dynamic for any user but be same email address and password below
+- EMAIL ADDRESS = admin@lifecare.com
+- PASSWORD= adminlifecare
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Requirements
 
-## Available Scripts
+- [Runtime or software required, such as Node.js]
+- [Database or other services, if applicable]
 
-In the project directory, you can run:
+### Steps to Run the Application
+1. Install Node.js on your computer.
+2. Open a terminal in the project folder.
+3. Run `npm install` to install the required packages.
+4. Run `npm run dev` to start the application.
+5. Open the URL shown in the terminal in your web browser.
 
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## SCREENSHOT IMAGES
+1. THE SIGNIN PAGE
+![alt text](<Screenshot 2026-12-16 165253.png>)
+- THE DASHBOARD
+![alt text](<Screenshot 2026-12-16 175922.png>)
+- THE PATIENT
+![alt text](<Screenshot 2026-12-16 180022.png>)
+![alt text](<Screenshot 2026-12-16 180115.png>)
+- THE ALL PATIENTS
+![alt text](<Screenshot 2026-12-16 180207.png>)
+- THE ALL APPOINTMENT
+![alt text](<Screenshot 2026-12-16 180300.png>)
+- THE AVAILABLE AND OFFLINE DOCTORS
+![alt text](<Screenshot 2026-12-16 180409.png>)
+- THE SETTINGS
+![alt text](<Screenshot 2026-12-16 180510.png>)

@@ -1,0 +1,90 @@
+.settings {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.settings-head h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.settings-head p {
+  margin: 8px 0 20px;
+  color: #536b70;
+}
+
+.settings-card {
+  display: grid;
+  gap: 20px;
+  max-width: 640px;
+  padding: 24px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgb(31 52 56 / 8%);
+}
+
+.settings-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.settings-card p {
+  margin: 0;
+  color: #536b70;
+}
+
+.theme-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.theme-options button {
+  min-width: 120px;
+  padding: 11px 16px;
+  border: 1px solid #dbe3ec;
+  border-radius: 7px;
+  background: #f4f8f7;
+  color: #1f3438;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-options button.selected {
+  border-color: #13877f;
+  background: #e9f5f2;
+  color: #13877f;
+}
+
+.theme-options button:focus-visible {
+  outline: 3px solid #a9dcd4;
+  outline-offset: 2px;
+}
+
+.theme-status {
+  font-size: 14px;
+}
+
+.app[data-theme="dark"] .settings-card {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.app[data-theme="dark"] .settings-head p,
+.app[data-theme="dark"] .settings-card p {
+  color: #cbd5e1;
+}
+
+.app[data-theme="dark"] .theme-options button {
+  border-color: #475569;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.app[data-theme="dark"] .theme-options button.selected {
+  border-color: #5eead4;
+  background: #134e4a;
+  color: #99f6e4;
+}

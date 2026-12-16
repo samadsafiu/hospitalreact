@@ -2,7 +2,7 @@
   box-sizing: border-box;
 }
 
-.login-page {
+.login {
   min-height: 100vh;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -11,26 +11,30 @@
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
-.login-section,
-.login-section2 {
+.login-art,
+.login-side {
   min-height: 100vh;
- 
   align-items: center;
   justify-content: center;
 }
 
-.login-section {
+.login-art {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
   background: #f4f7f6;
 }
 
-.login-section img {
+.login-art img {
   width: min(72%, 620px);
   max-height: 78vh;
   object-fit: contain;
   border-radius: 20px;
 }
 
-.login-section2 {
+.login-side {
+  display: grid;
+  place-items: center;
   background: #fff;
   padding: 48px;
 }
@@ -46,7 +50,7 @@
   letter-spacing: -1px;
 }
 
-.demo-credentials {
+.demo {
   margin: -20px 0 24px;
   color: #7a8b8d;
   font-size: 12px;
@@ -92,16 +96,16 @@
   box-shadow: 0 0 0 3px rgba(39, 137, 126, 0.09);
 }
 
-.password-field {
+.password {
   position: relative;
   margin-bottom: 20px;
 }
 
-.password-field input {
+.password input {
   padding: 0 72px 0 14px;
 }
 
-.password-field button {
+.password button {
   position: absolute;
   top: 50%;
   right: 14px;
@@ -120,7 +124,7 @@
   font-size: 13px;
 }
 
-.login-options {
+.options {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -128,7 +132,7 @@
   font-size: 13px;
 }
 
-.remember-option {
+.remember {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -136,19 +140,19 @@
   cursor: pointer;
 }
 
-.remember-option input {
+.remember input {
   width: 16px;
   height: 16px;
   accent-color: #277f76;
 }
 
-.login-options a {
+.options a {
   color: #277f76;
   font-weight: 700;
   text-decoration: none;
 }
 
-.login-options a:hover {
+.options a:hover {
   text-decoration: underline;
 }
 
@@ -168,20 +172,20 @@
   background: #206e67;
 }
 
-.password-field button:focus-visible,
-.login-options a:focus-visible,
+.password button:focus-visible,
+.options a:focus-visible,
 .login-submit:focus-visible {
   outline: 3px solid #aed8d1;
   outline-offset: 3px;
 }
 
-.landing-brand {
+.brand {
   display: flex;
   align-items: center;
   gap: 10px;
   font-size: 19px;
 }
-.landing-brand span {
+.brand span {
   width: 38px;
   height: 38px;
   display: grid;
@@ -192,7 +196,7 @@
   font-size: 26px;
 }
 
-#logomedia {
+#logo {
   width: 20px;
   height: 20px;
   max-width: 100%;
@@ -201,31 +205,42 @@
   border-radius: 0;
 }
 
-@media (max-width: 760px) {
-  .login-page {
+@media (max-width: 800px) {
+  .login {
     grid-template-columns: 1fr;
   }
 
-  .login-section {
+  .login-art {
     min-height: 220px;
+    padding: 16px;
   }
 
-  .login-section img {
+  .login-art img {
     width: 180px;
     max-height: 180px;
   }
 
-  #logomedia {
+  #logo {
     width: clamp(16px, 4vw, 20px);
     height: auto;
   }
 
-  .login-section2 {
+  .login-side {
     min-height: auto;
     padding: 40px 24px;
   }
 
   .login-card h1 {
     font-size: 28px;
+  }
+}
+
+@media (max-width: 380px) {
+  .login-side {
+    padding: 32px 16px;
+  }
+
+  .login-card h1 {
+    font-size: 24px;
   }
 }

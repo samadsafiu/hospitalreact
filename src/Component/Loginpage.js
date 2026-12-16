@@ -1,17 +1,17 @@
 import React, { useState } from 'react';
-import heart from '../heart.png';
+import heart from '../pictureimages/heart.png';
 import './Loginpage.css';
 
 function Loginpage({ onLoginSuccess }) {
   const [showPassword, setShowPassword] = useState(false);
   const [fullName, setFullName] = useState(() => window.localStorage.getItem('Studentname') || '');
   const [email, setEmail] = useState(() => {
-    const storedEmail = window.localStorage.getItem('email') || 'admin@carepoint.com';
+    const storedEmail = window.localStorage.getItem('email') || 'admin@lifecare.com';
     window.localStorage.setItem('email', storedEmail);
     return storedEmail;
   });
   const [password, setPassword] = useState(() => {
-    const storedPassword = window.localStorage.getItem('password') || 'admin123';
+    const storedPassword = window.localStorage.getItem('password') || 'adminlifecare';
     window.localStorage.setItem('password', storedPassword);
     return storedPassword;
   });
@@ -34,12 +34,12 @@ function Loginpage({ onLoginSuccess }) {
   };
 
   return (
-    <main className="login-page">
-      <section className="login-section">
+    <main className="login">
+      <section className="login-art">
       <div style={{display:"flex", alignItems:"center",marginTop:"30px",marginLeft:"10px"}}>
-            <div className="landing-brand">
+            <div className="brand">
           <span aria-hidden="true">
-            <img id="logomedia" src={heart} alt="Heart icon" />
+            <img id="logo" src={heart} alt="Heart icon" />
           </span>
           <strong>Lifecare</strong>
         </div>
@@ -50,7 +50,7 @@ function Loginpage({ onLoginSuccess }) {
      
       </section>
 
-      <section className="login-section2">
+      <section className="login-side">
         <div className="login-card">
           <h1>Sign in to your account</h1>
 
@@ -78,7 +78,7 @@ function Loginpage({ onLoginSuccess }) {
             />
 
             <label htmlFor="password">Password</label>
-            <div className="password-field">
+            <div className="password">
               <input
                 id="password"
                 name="password"

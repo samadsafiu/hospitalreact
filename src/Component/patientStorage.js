@@ -24,3 +24,4 @@ export function addPatient(patient) {
   const patients = [...getPatients(), patient];
   window.localStorage.setItem(PATIENTS_STORAGE_KEY, JSON.stringify(patients));
 }
+
