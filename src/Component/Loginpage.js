@@ -39,7 +39,7 @@ function Loginpage({ onLoginSuccess }) {
       <div style={{display:"flex", alignItems:"center",marginTop:"30px",marginLeft:"10px"}}>
             <div className="landing-brand">
           <span aria-hidden="true">
-            <img style={{height:"20px"}} src={heart} alt="Heart icon" />
+            <img id="logomedia" src={heart} alt="Heart icon" />
           </span>
           <strong>Lifecare</strong>
         </div>

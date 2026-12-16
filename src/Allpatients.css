@@ -1,0 +1,76 @@
+.all-patients-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.all-patients-header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.all-patients-header p {
+  margin: 8px 0 20px;
+  color: #536b70;
+}
+
+.all-patients-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 16px;
+}
+
+.all-patients-card {
+  min-width: 0;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgb(31 52 56 / 8%);
+}
+
+.all-patients-card h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.all-patients-card dl {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.all-patients-card dl > div {
+  min-width: 0;
+}
+
+.all-patients-card dt {
+  color: #536b70;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.all-patients-card dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.all-patients-empty,
+.all-patients-error {
+  padding: 16px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.all-patients-error {
+  color: #a12626;
+}
+
+@media (max-width: 480px) {
+  .all-patients-header h1 {
+    font-size: 26px;
+  }
+
+  .all-patients-card {
+    padding: 16px;
+  }
+}

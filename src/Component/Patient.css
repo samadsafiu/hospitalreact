@@ -1,0 +1,141 @@
+.register-container {
+  padding: 30px;
+  background: #f5f8fc;
+  min-height: 100vh;
+}
+
+.register-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.register-header h1 {
+  color: #17324d;
+  margin-bottom: 8px;
+}
+
+.register-header p {
+  color: #64748b;
+}
+
+.register-container form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section h3 {
+  color: #17324d;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 13px;
+  border: 1px solid #dbe3ec;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #1677d2;
+  box-shadow: 0 0 0 3px rgba(22,119,210,0.1);
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.form-buttons button,
+.back-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.submit-btn {
+  background: #1677d2;
+  color: white;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancel-btn,
+.back-btn {
+  background: #eaf0f7;
+  color: #334155;
+}
+
+.error-message {
+  color: #dc2626;
+}
+
+@media (max-width: 650px) {
+  .register-container {
+    padding: 15px;
+  }
+
+  .register-header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: span 1;
+  }
+
+  .register-container form {
+    padding: 18px;
+  }
+}
